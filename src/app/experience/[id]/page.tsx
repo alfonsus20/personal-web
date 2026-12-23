@@ -1,81 +1,64 @@
-import experienceList from "@/data/experience";
-import Image from "next/image";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import clsx from "clsx";
+import ProjectFlow from "@/components/project/ProjectFlow";
+import experienceList from "@/data/experience";
+import { formatPeriod } from "@/utils/period";
 
-import Project1 from "@/assets/images/experience/garena/projects/lucky-spin.png";
-import ProjectCard from "@/components/experience/ProjectCard";
-
-export const generateStaticParams = () => {
-  return experienceList.map((exp) => ({
-    params: {
-      id: exp.id,
-    },
-  }));
+type ExperienceDetailProps = {
+  params: Promise<{ id: string }>;
 };
 
-const getExperience = (id: string) => {
-  const experience = experienceList.find((exp) => exp.id === id);
-  return experience;
+export const generateStaticParams = () =>
+  experienceList.map(({ id }) => ({ id }));
+
+const getExperience = async (params: ExperienceDetailProps["params"]) => {
+  const { id } = await params;
+  return experienceList.find((experience) => experience.id === id);
 };
 
-const ExperienceDetail = async (props: { params: Promise<{ id: string }> }) => {
-  const params = await props.params;
+export const generateMetadata = async ({
+  params,
+}: ExperienceDetailProps): Promise<Metadata> => {
+  const experience = await getExperience(params);
+  if (!experience) return {};
 
-  const {
-    id
-  } = params;
+  const { company, jobTitle } = experience;
 
-  const experience = getExperience(id);
+  return {
+    title: company.name,
+    description: `What Alfonsus Avianto Chandrawan built at ${company.name} as a ${jobTitle}.`,
+  };
+};
+
+const ExperienceDetail = async ({ params }: ExperienceDetailProps) => {
+  const experience = await getExperience(params);
 
   if (!experience) {
     return notFound();
   }
 
-  const { company, description, jobTitle, startDate, endDate, projects } =
+  const { company, jobTitle, city, startDate, endDate, highlights, projects } =
     experience;
 
   return (
-    <div className="max-w-screen-xl mx-auto pt-6 pb-10 px-4 sm:px-6 2xl:px-0 space-y-10">
-      <section className="flex gap-10 items-center flex-col sm:flex-row justify-center sm:justify-normal">
-        <Image
-          src={company.logo}
-          alt={company.name}
-          width={250}
-          height={250}
-          className="aspect-square object-contain shadow-lg rounded-lg p-2"
-          placeholder="blur"
-        />
-        <div className="mb-2 md:mb-10 text-center sm:text-left">
-          <h1 className="font-semibold text-3xl mb-2">{jobTitle}</h1>
-          <div className="inline-flex gap-1.5">
-            <span>{company.name}</span>
-            <span>•</span>
-            <span>
-              {startDate} - {endDate || "present"}
-            </span>
-          </div>
-        </div>
+    <>
+      <section className="gutter pb-[clamp(48px,6vw,88px)] pt-[clamp(32px,5vw,72px)]">
+        <h1 className="text-[clamp(30px,4.1vw,56px)] font-semibold leading-[1.1] tracking-[-0.025em]">
+          {company.name}
+        </h1>
+        <p className="mb-[clamp(32px,4vw,56px)] mt-3.5 text-soft">
+          {jobTitle}, {formatPeriod(startDate, endDate)}. {city}, Indonesia.
+        </p>
+        <ul className="grid max-w-[1080px] gap-x-[clamp(28px,5vw,80px)] gap-y-[18px] md:grid-cols-2">
+          {highlights.map((highlight, index) => (
+            <li key={index}>{highlight}</li>
+          ))}
+        </ul>
       </section>
-      <section>
-        <h2 className="text-2xl font-semibold mb-4">About the Company</h2>
-        <div className="text-justify">{company.about}</div>
-      </section>
-      <section>
-        <h2 className="text-2xl font-semibold mb-4">Job Description</h2>
-        <div className="text-justify">{description}</div>
-      </section>
-      {projects && projects.length > 0 && (
-        <section id="projects">
-          <h2 className="text-2xl font-semibold mb-4">Projects</h2>
-          <ul className="list-decimal pl-6 space-y-8">
-            {projects.map((project, idx) => (
-              <ProjectCard key={idx} {...project} />
-            ))}
-          </ul>
-        </section>
-      )}
-    </div>
+      {projects?.map((project) => (
+        <ProjectFlow key={project.id} {...project} />
+      ))}
+    </>
   );
 };
 

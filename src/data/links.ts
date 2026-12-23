@@ -5,4 +5,4 @@ export const RESUME_LINK =
 
 export const LINKEDIN_LINK = "https://www.linkedin.com/in/alfonsusavianto";
 
-export const EMAIL_LINK = "mailto:alfonschandrawan@gmail.com";
+export const EMAIL = "alfonschandrawan@gmail.com";

@@ -12,14 +12,14 @@ My personal portfolio built with Next.js and TypeScript. Shows my work experienc
 - Built with Next.js 16 and React 19
 - Written in TypeScript
 - Styled with Tailwind CSS
-- Smooth animations using Motion
+- Phone and desktop views of each project flow
 - Works on mobile and desktop
 - Has sitemap and robots.txt for SEO
 - Sections include:
-  - Intro/Hero
-  - Work experience
-  - Projects
-  - Skills
+  - Intro
+  - Selected work
+  - Career journey
+  - Tools
   - Contact
 
 ## Tech Stack
@@ -28,9 +28,6 @@ My personal portfolio built with Next.js and TypeScript. Shows my work experienc
 - **[React 19](https://react.dev/)** - UI library
 - **[TypeScript](https://www.typescriptlang.org/)** - Type safety
 - **[Tailwind CSS](https://tailwindcss.com/)** - Styling
-- **[Motion](https://motion.dev/)** - Animations
-- **[React Intersection Observer](https://github.com/thebuilder/react-intersection-observer)** - Scroll animations
-- **[React Icons](https://react-icons.github.io/react-icons/)** - Icons
 
 ## 📁 Project Structure
 
@@ -95,8 +92,8 @@ Alternatively, you can deploy to any platform that supports Next.js applications
 To customize this portfolio for your own use:
 
 1. Update data files in `src/data/`:
-   - `experience.tsx` - Your work experience
-   - `projects.ts` - Your projects
+   - `experience.tsx` - Your work experience and its projects
+   - `selected-work.ts` - Projects shown on the homepage
    - `skills.ts` - Your skills
    - `links.ts` - Your social media links
 Scripts
@@ -115,8 +112,8 @@ Easy to deploy on [Vercel](https://vercel.com) or any platform that supports Nex
 To make this yours:
 
 1. Edit data files in `src/data/`:
-   - `experience.tsx` - Work history
-   - `projects.ts` - Your projects
+   - `experience.tsx` - Work history and projects
+   - `selected-work.ts` - Projects shown on the homepage
    - `skills.ts` - Your skills
    - `links.ts` - Social links
 

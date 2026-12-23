@@ -1,11 +1,9 @@
-import { Section } from "../types/section";
+import { MenuItem } from "@/types/menu";
 
-const menus = [
-  { href: "/#hero", name: "Home" },
+const menus: MenuItem[] = [
+  { href: "/#work", name: "Work" },
   { href: "/#experience", name: "Experience" },
-  { href: "/#skills", name: "Skills" },
-  { href: "/#portfolio", name: "Portfolio" },
   { href: "/#contact", name: "Contact" },
-] satisfies Section[];
+];
 
 export default menus;

@@ -1,5 +1,5 @@
 // Traveloka
-import TravelokaLogo from "@/assets/images/experience/traveloka/logo.png";
+import TravelokaMark from "@/assets/images/experience/traveloka/mark.webp";
 import SCO2 from "@/assets/images/experience/traveloka/projects/sco/SCO-2.jpg";
 import SCO3 from "@/assets/images/experience/traveloka/projects/sco/SCO-3.jpg";
 import SCO4 from "@/assets/images/experience/traveloka/projects/sco/SCO-4.jpg";
@@ -7,10 +7,8 @@ import SCO5 from "@/assets/images/experience/traveloka/projects/sco/SCO-5.jpg";
 import TrainSEOStation1 from "@/assets/images/experience/traveloka/projects/train-seo/station-1.png";
 import TrainSEOStation2 from "@/assets/images/experience/traveloka/projects/train-seo/station-2.png";
 import TrainSEOStation3 from "@/assets/images/experience/traveloka/projects/train-seo/station-3.png";
-import TransSEORoute1 from "@/assets/images/experience/traveloka/projects/train-seo/route-1.png";
+import TrainSEORoute1 from "@/assets/images/experience/traveloka/projects/train-seo/route-1.png";
 import Berau1 from "@/assets/images/experience/traveloka/projects/berau/berau-1.png";
-import Berau2 from "@/assets/images/experience/traveloka/projects/berau/berau-2.png";
-import Berau3 from "@/assets/images/experience/traveloka/projects/berau/berau-3.png";
 import Berau4 from "@/assets/images/experience/traveloka/projects/berau/berau-4.png";
 import Berau5 from "@/assets/images/experience/traveloka/projects/berau/berau-5.png";
 import Berau6 from "@/assets/images/experience/traveloka/projects/berau/berau-6.png";
@@ -42,7 +40,7 @@ import Nachos6 from "@/assets/images/experience/traveloka/projects/nachos/nachos
 import Nachos7 from "@/assets/images/experience/traveloka/projects/nachos/nachos-mobile-7.png";
 
 // McEasy
-import McEasyLogo from "@/assets/images/experience/mceasy/logo.webp";
+import McEasyMark from "@/assets/images/experience/mceasy/mark.webp";
 import FleetAvailability from "@/assets/images/experience/mceasy/projects/fleet-availability.png";
 import FleetTask1 from "@/assets/images/experience/mceasy/projects/fleet-task.png";
 import FleetTask2 from "@/assets/images/experience/mceasy/projects/fleet-task-2.png";
@@ -52,15 +50,12 @@ import OrderManagement2 from "@/assets/images/experience/mceasy/projects/deliver
 import Liveview from "@/assets/images/experience/mceasy/projects/liveview.png";
 
 // Garena
-import GarenaLogo from "@/assets/images/experience/garena/logo.png";
+import GarenaMark from "@/assets/images/experience/garena/mark.webp";
 import GambitChest from "@/assets/images/experience/garena/projects/gambit-chest.png";
 import LuckySpin from "@/assets/images/experience/garena/projects/lucky-spin.png";
 
 // Tiket.com
-import TiketLogo from "@/assets/images/experience/tiket/logo.png";
-import Carpool from "@/assets/images/experience/tiket/projects/car-pool.png";
-import Carpool2 from "@/assets/images/experience/tiket/projects/car-pool-2.png";
-import Carpool3 from "@/assets/images/experience/tiket/projects/car-pool-3.png";
+import TiketMark from "@/assets/images/experience/tiket/mark.webp";
 import Carpool4 from "@/assets/images/experience/tiket/projects/car-pool-4.png";
 import Carpool5 from "@/assets/images/experience/tiket/projects/car-pool-5.png";
 import Carpool6 from "@/assets/images/experience/tiket/projects/car-pool-6.png";
@@ -69,431 +64,404 @@ import CarRentalDashboard from "@/assets/images/experience/tiket/projects/car-re
 import FlightDashboard from "@/assets/images/experience/tiket/projects/flight-dashboard.png";
 
 // Kalbe
-import KalbeLogo from "@/assets/images/experience/kalbe/logo.png";
+import KalbeMark from "@/assets/images/experience/kalbe/mark.webp";
 
 // Lingotalk
-import LingotalkLogo from "@/assets/images/experience/lingotalk/logo.webp";
-
-import { FaLink } from "react-icons/fa";
+import LingotalkMark from "@/assets/images/experience/lingotalk/mark.webp";
 
 import { ExperienceData } from "@/types/data";
 
 const EXPERIENCE_DATA: ExperienceData[] = [
   {
-    jobTitle: "Software Engineer",
-    company: {
-      name: "Traveloka",
-      websiteURL: "https://www.traveloka.com",
-      logo: TravelokaLogo,
-      about:
-        "Traveloka is a leading Southeast Asian online travel company that provides a wide range of travel needs in one platform, enabling customers to create moments together with their loved ones. Traveloka offers flights, hotels, trains, flight + hotel packages, attractions & activities, connectivity products, airport transports, and buses.",
-    },
-    location: "Jakarta, Indonesia",
-    startDate: "March 2024",
-    description: (
-      <ul>
-        <li>
-          Develop and maintain desktop and mobile web applications, internal
-          tools, Chrome extensions, and mobile apps for{" "}
-          <span className="font-semibold">six different business products</span>{" "}
-          using <span className="font-semibold">Next.js</span>,{" "}
-          <span className="font-semibold">TypeScript</span>, and{" "}
-          <span className="font-semibold">React Native</span>.
-        </li>
-        <li>
-          Migrated internal CI/CD pipelines from{" "}
-          <span className="font-semibold">AWS CodeBuild</span> to{" "}
-          <span className="font-semibold">GitHub Actions</span>, implementing
-          caching strategies that reduced build and deployment time by{" "}
-          <span className="font-semibold">42%</span>.
-        </li>
-        <li>
-          Take the initiative to resolve security vulnerabilities across{" "}
-          <span className="font-semibold">9 repositories</span>, resolve{" "}
-          <span className="font-semibold">79 critical</span> and{" "}
-          <span className="font-semibold">403 high-priority</span>{" "}
-          vulnerabilities, modernize outdated tools, and improve system security
-          and maintainability.
-        </li>
-        <li>
-          Develop web end-to-end automation test cases using{" "}
-          <span className="font-semibold">Playwright</span>, increasing test
-          coverage by <span className="font-semibold">49.58%</span>, reducing
-          manual effort, and improving testing stability.
-        </li>
-        <li>
-          Automated business processes with{" "}
-          <span className="font-semibold">Puppeteer</span> and{" "}
-          <span className="font-semibold">UiPath RPA</span>, saving{" "}
-          <span className="font-semibold">~$1,800/month</span> in operational
-          costs.
-        </li>
-        <li>
-          Mentor interns and new joiners by providing technical guidance,
-          onboarding support, and regular code reviews.
-        </li>
-        <li>
-          Participated in on-call rotations and documented technical
-          specifications and design decisions.
-        </li>
-      </ul>
-    ),
     id: "traveloka",
-    projects: [
-      {
-        name: "Bus Reschedule",
-        screenshots: [
-          {
-            interfaceType: "mobile",
-            images: [
-              Berau1,
-              Berau2,
-              Berau3,
-              Berau4,
-              Berau5,
-              Berau6,
-              Berau7,
-              Berau8,
-            ],
-          },
-        ],
-      },
-      {
-        name: "Insurance Checkout Page",
-        screenshots: [
-          {
-            interfaceType: "mobile",
-            images: [SCO2, SCO3, SCO4, SCO5],
-          },
-        ],
-      },
-      {
-        name: "Preflight Report",
-        screenshots: [
-          {
-            images: [
-              LatiosDesktop1,
-              LatiosDesktop2,
-              LatiosDesktop3,
-              LatiosDesktop4,
-              LatiosDesktop5,
-            ],
-            interfaceType: "desktop",
-          },
-          {
-            images: [Latios1, Latios2, Latios3, Latios4, Latios5],
-            interfaceType: "mobile",
-          },
-        ],
-      },
-
-      {
-        name: "Flight Name Correction",
-        screenshots: [
-          {
-            images: [
-              NachosDesktop1,
-              NachosDesktop2,
-              NachosDesktop3,
-              NachosDesktop4,
-              NachosDesktop5,
-              NachosDesktop6,
-              NachosDesktop7,
-            ],
-            interfaceType: "desktop",
-          },
-          {
-            images: [
-              Nachos1,
-              Nachos2,
-              Nachos3,
-              Nachos4,
-              Nachos5,
-              Nachos6,
-              Nachos7,
-            ],
-            interfaceType: "mobile",
-          },
-        ],
-      },
-
-      {
-        name: "Train SEO Page",
-        screenshots: [
-          {
-            images: [
-              TrainSEOStation1,
-              TrainSEOStation2,
-              TrainSEOStation3,
-              TransSEORoute1,
-            ],
-            interfaceType: "desktop",
-          },
-        ],
-        description: (
-          <ul>
-            <li>
-              <a
-                href="https://www.traveloka.com/id-id/kereta-api/stasiun/gambir"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-400 inline-flex items-center"
-              >
-                Gambir Station Page <FaLink className="ml-1" />
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://www.traveloka.com/id-id/kereta-api/rute/jakarta.yogyakarta"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-400 inline-flex items-center"
-              >
-                Train from Jakarta to Yogyakarta <FaLink className="ml-1" />
-              </a>
-            </li>
-          </ul>
-        ),
-      },
-    ],
-  },
-  {
-    jobTitle: "Frontend Engineer",
-    company: {
-      name: "McEasy",
-      websiteURL: "https://mceasy.com",
-      logo: McEasyLogo,
-      about:
-        "McEasy is a technology innovation company specializing in providing integrated digital solutions for transportation and supply chain management. As a pioneer in developing platforms connected to the Internet of Things (IoT) and telematics, McEasy enhances operational efficiency across various business sectors. Through the development of the Fleet Transportation Management System (FTMS), McEasy improves efficiency, productivity, safety, and visibility in the transportation sector's operations in Indonesia.",
-    },
-    location: "Surabaya, Indonesia",
-    startDate: "Sep 2023",
-    endDate: "March 2024",
-    description: (
+    jobTitle: "Software Engineer",
+    company: { name: "Traveloka", mark: TravelokaMark },
+    city: "Jakarta",
+    startDate: "Mar 2024",
+    highlights: [
       <>
-        I&apos;m currently working on an exciting project to create a logistic
-        and supply chain software using{" "}
-        <span className="font-semibold">Vue.js</span>,{" "}
-        <span className="font-semibold">Bootstrap</span>,{" "}
-        <span className="font-semibold">Vuex</span>, and{" "}
-        <span className="font-semibold">SASS</span>. This helps us build a
-        user-friendly and responsive interfaceType. I&apos;m also making data
-        look awesome with <span className="font-semibold">Chart.js</span> and
-        integrating Google Maps for location services. And, I make sure our code
-        is top-notch by reviewing what our team and others contribute, making
-        sure we stick to the best practices and project guidelines.
-      </>
-    ),
-    id: "mceasy",
+        Build web apps, internal tools, Chrome extensions and mobile apps for{" "}
+        <strong>six business products</strong> with Next.js, TypeScript and
+        React Native.
+      </>,
+      <>
+        Moved CI/CD from AWS CodeBuild to GitHub Actions and cut build and
+        deployment time by <strong>42%</strong>.
+      </>,
+      <>
+        Resolved{" "}
+        <strong>79 critical and 403 high-priority vulnerabilities</strong>{" "}
+        across 9 repositories.
+      </>,
+      <>
+        Raised end-to-end test coverage by <strong>49.58%</strong> with
+        Playwright.
+      </>,
+      <>
+        Automated business processes with Puppeteer and UiPath, saving about{" "}
+        <strong>$1,800 a month</strong>.
+      </>,
+      <>Mentor interns and new joiners, review code, and take on-call rotations.</>,
+    ],
     projects: [
       {
-        name: "Dashboard",
-        screenshots: [
-          {
-            interfaceType: "desktop",
-            images: [Dashboard],
-          },
-        ],
+        id: "flight-name-correction",
+        name: "Flight name correction",
+        tagline: "Fix a misspelled name on a ticket you already bought.",
+        description:
+          "Fix a misspelled name on a ticket you already bought. The page checks whether the airline allows it, collects the documents and tracks the request.",
+        cover: {
+          background: "#bfe0f7",
+          layers: [
+            { image: NachosDesktop2, slot: "windowBeside", trimMargins: true },
+            { image: Nachos2, slot: "phoneBeside", statusBar: true },
+          ],
+        },
+        screens: {
+          mobile: [
+            { image: Nachos1, caption: "Choose the passenger" },
+            { image: Nachos2, caption: "Enter the correct name" },
+            { image: Nachos3, caption: "Check if it’s allowed" },
+            { image: Nachos4, caption: "Upload documents" },
+            { image: Nachos5, caption: "Review the change" },
+            { image: Nachos6, caption: "Request submitted" },
+            { image: Nachos7, caption: "Follow its progress" },
+          ],
+          desktop: [
+            { image: NachosDesktop1, caption: "Choose the passenger", trimMargins: true },
+            { image: NachosDesktop2, caption: "Enter the correct name", trimMargins: true },
+            { image: NachosDesktop3, caption: "Check if it’s allowed", trimMargins: true },
+            { image: NachosDesktop4, caption: "Upload documents", trimMargins: true },
+            { image: NachosDesktop5, caption: "Review the change", trimMargins: true },
+            { image: NachosDesktop6, caption: "Request submitted", trimMargins: true },
+            { image: NachosDesktop7, caption: "Follow its progress", trimMargins: true },
+          ],
+        },
       },
       {
-        name: "Fleet Availability",
-        screenshots: [
-          {
-            interfaceType: "desktop",
-            images: [FleetAvailability],
-          },
-        ],
+        id: "bus-reschedule",
+        name: "Bus reschedule",
+        tagline: "Move a booked bus trip to another departure.",
+        description:
+          "Move a booked bus trip to another departure. The original seat stays yours until the change is complete.",
+        cover: {
+          background: "#d5e8b8",
+          layers: [
+            { image: Berau5, slot: "phoneTiltLeft", statusBar: true },
+            { image: Berau6, slot: "phoneTiltRight", statusBar: true },
+            { image: Berau8, slot: "phoneTiltCenter", statusBar: true },
+          ],
+        },
+        screens: {
+          mobile: [
+            { image: Berau1, caption: "Pick the trip" },
+            { image: Berau4, caption: "Choose a new date" },
+            { image: Berau5, caption: "Compare departures" },
+            { image: Berau6, caption: "Pick a seat" },
+            { image: Berau7, caption: "Compare old and new" },
+            { image: Berau8, caption: "Pay the difference" },
+          ],
+        },
       },
       {
-        name: "Liveview Monitoring",
-        screenshots: [
-          {
-            interfaceType: "desktop",
-            images: [Liveview],
-          },
-        ],
+        id: "preflight-report",
+        name: "Preflight report",
+        tagline: "Report a flight change the airline didn’t announce.",
+        description:
+          "Airlines don’t always notify Traveloka when a flight changes. Travellers can report the change with proof and get a confirmation by email.",
+        cover: {
+          background: "#0b58b4",
+          layers: [
+            { image: Latios5, slot: "phoneDuoFront" },
+            { image: Latios1, slot: "phoneDuoBack" },
+          ],
+        },
+        screens: {
+          mobile: [
+            { image: Latios1, caption: "What to expect" },
+            { image: Latios2, caption: "Help at the airport" },
+            { image: Latios3, caption: "Add proof" },
+            { image: Latios4, caption: "Describe what happened" },
+            { image: Latios5, caption: "Report submitted" },
+          ],
+          desktop: [
+            { image: LatiosDesktop1, caption: "What to expect", trimMargins: true },
+            { image: LatiosDesktop2, caption: "Help at the airport", trimMargins: true },
+            { image: LatiosDesktop3, caption: "Add proof", trimMargins: true },
+            { image: LatiosDesktop4, caption: "Describe what happened", trimMargins: true },
+            { image: LatiosDesktop5, caption: "Report submitted", trimMargins: true },
+          ],
+        },
       },
       {
-        name: "Fleet Task Management",
-        screenshots: [
-          {
-            interfaceType: "desktop",
-            images: [FleetTask1, FleetTask2],
-          },
-        ],
+        id: "insurance-checkout",
+        name: "Insurance checkout",
+        tagline: "Add cover to a flight you’ve already booked.",
+        description:
+          "Add baggage, delay or travel cover to an existing flight booking in two steps: choose the cover, then pay.",
+        cover: {
+          background: "#dcd8f0",
+          layers: [
+            { image: SCO4, slot: "phoneRowLeft" },
+            { image: SCO2, slot: "phoneRowCenter" },
+            { image: SCO3, slot: "phoneRowRight" },
+          ],
+        },
+        screens: {
+          mobile: [
+            { image: SCO2, caption: "Choose cover" },
+            { image: SCO3, caption: "See the total" },
+            { image: SCO4, caption: "Read the terms" },
+            { image: SCO5, caption: "What is and isn’t covered" },
+          ],
+        },
       },
       {
-        name: "Order Management",
-        screenshots: [
-          {
-            interfaceType: "desktop",
-            images: [OrderManagement, OrderManagement2],
-          },
-        ],
+        id: "train-pages",
+        name: "Train station and route pages",
+        tagline: "Timetables, fares and answers, built for search.",
+        description: (
+          <>
+            Search landing pages with timetables, fares and answers to common
+            questions.{" "}
+            <a
+              href="https://www.traveloka.com/id-id/kereta-api/stasiun/gambir"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Gambir station
+            </a>{" "}
+            and{" "}
+            <a
+              href="https://www.traveloka.com/id-id/kereta-api/rute/jakarta.yogyakarta"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Jakarta to Yogyakarta
+            </a>{" "}
+            are live.
+          </>
+        ),
+        cover: {
+          background: "#2c4459",
+          layers: [
+            { image: TrainSEOStation1, slot: "windowStackBack", trimMargins: true },
+            { image: TrainSEORoute1, slot: "windowStackFront", trimMargins: true },
+          ],
+        },
+        screens: {
+          desktop: [
+            { image: TrainSEORoute1, caption: "Jakarta to Yogyakarta", trimMargins: true },
+            { image: TrainSEOStation1, caption: "Gambir station", trimMargins: true },
+            { image: TrainSEOStation2, caption: "Station questions", trimMargins: true },
+            { image: TrainSEOStation3, caption: "Trains and routes", trimMargins: true },
+          ],
+        },
       },
     ],
   },
   {
+    id: "mceasy",
+    jobTitle: "Frontend Engineer",
+    company: { name: "McEasy", mark: McEasyMark },
+    city: "Surabaya",
+    startDate: "Sep 2023",
+    endDate: "Mar 2024",
+    highlights: [
+      <>
+        Built <strong>logistics and supply chain software</strong> with Vue.js,
+        Vuex and Sass, including Chart.js dashboards and Google Maps tracking.
+      </>,
+    ],
+    projects: [
+      {
+        id: "live-view",
+        name: "Live view",
+        tagline: "Follow every vehicle on a map, with its deliveries alongside.",
+        cover: {
+          background: "#143d8c",
+          layers: [{ image: Liveview, slot: "windowBleedRight" }],
+        },
+        screens: { desktop: [{ image: Liveview, caption: "Vehicle on the live map" }] },
+      },
+      {
+        id: "fleet-availability",
+        name: "Fleet availability",
+        tagline: "See which vehicles are free, hour by hour.",
+        cover: {
+          background: "#d9e4f6",
+          layers: [{ image: FleetAvailability, slot: "windowBleedRight" }],
+        },
+        screens: { desktop: [{ image: FleetAvailability, caption: "Daily vehicle schedule" }] },
+      },
+      {
+        id: "fleet-tasks",
+        name: "Fleet tasks",
+        tagline: "Find and filter every assignment.",
+        cover: {
+          background: "#d9e4f6",
+          layers: [{ image: FleetTask2, slot: "windowBleedLeft" }],
+        },
+        screens: {
+          desktop: [
+            { image: FleetTask1, caption: "All assignments" },
+            { image: FleetTask2, caption: "Filter assignments" },
+          ],
+        },
+      },
+      {
+        id: "orders",
+        name: "Orders",
+        tagline: "Take a delivery from draft to received.",
+        cover: {
+          background: "#f4c9c6",
+          layers: [{ image: OrderManagement, slot: "windowBleedRight" }],
+        },
+        screens: {
+          desktop: [
+            { image: OrderManagement, caption: "Delivery details" },
+            { image: OrderManagement2, caption: "Choose table columns" },
+          ],
+        },
+      },
+      {
+        id: "dashboard",
+        name: "Dashboard",
+        tagline: "Deliveries, vehicles and fuel at a glance.",
+        cover: {
+          background: "#f4c9c6",
+          layers: [{ image: Dashboard, slot: "windowBleedLeft" }],
+        },
+        screens: { desktop: [{ image: Dashboard, caption: "Delivery overview" }] },
+      },
+    ],
+  },
+  {
+    id: "kalbe",
     jobTitle: "Frontend Engineer Intern",
-    company: {
-      name: "Kalbe Group",
-      websiteURL: "https://cakraradhamustika.com",
-      logo: KalbeLogo,
-      about:
-        "PT Cakra Radha Mustika is a Total Business Solution-based company that provides services by helping other companies run projects or campaigns from the initial process to the final step. These services start from building the foundation of a company's brand to reach a bigger audience (brand awareness), effectively creating or changing user behavior (lead generation), running acquisition programs to conducting customer retention.",
-    },
-    location: "Jakarta, Indonesia",
+    company: { name: "Kalbe Group", mark: KalbeMark },
+    city: "Jakarta",
     startDate: "Jan 2023",
     endDate: "Apr 2023",
-    description: (
+    highlights: [
       <>
-        I took charge of developing our Human Resource Management System and our
-        company profile website using{" "}
-        <span className="font-semibold">Next.js</span>,{" "}
-        <span className="font-semibold">Typescript</span>,{" "}
-        <span className="font-semibold">Tailwind CSS</span>, and{" "}
-        <span className="font-semibold">React Query</span>. The successful
-        delivery of these projects earned positive feedback from our
-        stakeholders. I also improved security and usability by implementing
-        single sign-on through our login portal.
-      </>
-    ),
-    id: "kalbe",
+        Built the HR management system and company site with Next.js and
+        TypeScript, and added <strong>single sign-on</strong>.
+      </>,
+    ],
   },
   {
+    id: "garena",
     jobTitle: "Frontend Engineer Intern",
-    company: {
-      name: "Garena",
-      websiteURL: "https://www.garena.com",
-      logo: GarenaLogo,
-      about:
-        "Garena is a Singaporean game developer and publisher of free online games. It is the digital entertainment arm of parent company Sea Ltd, which was formerly named Garena.",
-    },
-    location: "Jakarta, Indonesia",
+    company: { name: "Garena", mark: GarenaMark },
+    city: "Jakarta",
     startDate: "Aug 2022",
     endDate: "Nov 2022",
-    description: (
+    highlights: [
       <>
-        I transformed UI designs into responsive gamified websites using{" "}
-        <span className="font-semibold">React.js</span>,{" "}
-        <span className="font-semibold">Redux</span>, and{" "}
-        <span className="font-semibold">SASS</span>. I also built and maintained
-        five in-game event websites for Garena and used a Linux-based virtual
-        machine along with Gitlab for collaboration.
-      </>
-    ),
-    id: "garena",
+        Built and maintained <strong>five in-game event sites</strong> with
+        React and Redux.
+      </>,
+    ],
     projects: [
       {
+        id: "lucky-spin",
         name: "Lucky Spin",
-        screenshots: [
-          {
-            interfaceType: "desktop",
-            images: [LuckySpin],
-          },
-        ],
+        tagline: "A prize wheel for an esports league event.",
+        cover: {
+          background: "#4a1b8f",
+          layers: [{ image: LuckySpin, slot: "windowWhole" }],
+        },
+        screens: { desktop: [{ image: LuckySpin, caption: "Spin the wheel" }] },
       },
       {
+        id: "gambit-chest",
         name: "Gambit Chest",
-        screenshots: [
-          {
-            interfaceType: "desktop",
-            images: [GambitChest],
-          },
-        ],
+        tagline: "Pick the rewards you want, then draw for them.",
+        cover: {
+          background: "#a8391c",
+          layers: [{ image: GambitChest, slot: "windowWhole" }],
+        },
+        screens: { desktop: [{ image: GambitChest, caption: "Choose rewards and draw" }] },
       },
     ],
   },
   {
+    id: "tiket",
     jobTitle: "Frontend Engineer Intern",
-    company: {
-      name: "Tiket.com",
-      websiteURL: "https://www.tiket.com/",
-      logo: TiketLogo,
-      about:
-        "Tiket.com is a prominent Indonesian online travel and entertainment platform headquartered in Jakarta. Specializing in flight and hotel bookings, holiday packages, and event ticketing, Tiket.com is recognized for its commitment to digital innovation and enhancing user experiences in the dynamic online travel sector.",
-    },
-    location: "Jakarta, Indonesia",
+    company: { name: "Tiket.com", mark: TiketMark },
+    city: "Jakarta",
     startDate: "Dec 2021",
     endDate: "Jul 2022",
-    description: (
+    highlights: [
       <>
-        Utilized Scrum development methodologies and{" "}
-        <span className="font-semibold">Jira</span> as a collaboration tool. I
-        took charge of resolving critical bugs and implementing new features in
-        the flight and ground transport dashboard repositories, utilizing{" "}
-        <span className="font-semibold">React.js</span> and{" "}
-        <span className="font-semibold">Redux</span> as the primary technologies
-        for state management. I also implemented new test cases using{" "}
-        <span className="font-semibold">Jest</span>,{" "}
-        <span className="font-semibold">React Testing Library</span>, and{" "}
-        <span className="font-semibold">Enzyme</span>, resulting in a 12%
-        increase in unit testing coverage for the flight dashboard repository,
-        as reported by SonarQube.
-      </>
-    ),
-    id: "tiket",
+        Shipped features and critical fixes for the flight and ground transport
+        dashboards. Raised unit test coverage on the flight dashboard by{" "}
+        <strong>12%</strong>.
+      </>,
+    ],
     projects: [
       {
-        name: "Car Pool Management (Car Rental)",
-        screenshots: [
-          {
-            interfaceType: "desktop",
-            images: [Carpool, Carpool2, Carpool3, Carpool4, Carpool5, Carpool6],
-          },
-        ],
+        id: "car-rental-dashboard",
+        name: "Car rental dashboard",
+        tagline: "Where rental partners confirm and manage orders.",
+        cover: {
+          background: "#ffdc00",
+          layers: [{ image: CarRentalDashboard, slot: "windowBleedRight" }],
+        },
+        screens: { desktop: [{ image: CarRentalDashboard, caption: "Partner orders" }] },
       },
       {
-        name: "Car Rental SEO Dashboard",
-        screenshots: [
-          {
-            interfaceType: "desktop",
-            images: [CarRentalSeo],
-          },
-        ],
+        id: "flight-dashboard",
+        name: "Flight dashboard",
+        tagline: "Where the flight team tracks ticket issuance.",
+        cover: {
+          background: "#0064d2",
+          layers: [{ image: FlightDashboard, slot: "windowBleedLeft" }],
+        },
+        screens: { desktop: [{ image: FlightDashboard, caption: "Issuance status" }] },
       },
       {
-        name: "Car Rental Dashboard",
-        screenshots: [
-          {
-            interfaceType: "desktop",
-            images: [CarRentalDashboard],
-          },
-        ],
+        id: "car-pool-management",
+        name: "Car pool management",
+        tagline: "Where partners keep their pick-up points.",
+        cover: {
+          background: "#0064d2",
+          layers: [{ image: Carpool4, slot: "windowBleedRightLarge" }],
+        },
+        screens: {
+          desktop: [
+            { image: Carpool4, caption: "All pools" },
+            { image: Carpool5, caption: "Add a pool" },
+            { image: Carpool6, caption: "Delete a pool" },
+          ],
+        },
       },
       {
-        name: "Flight Dashboard",
-        screenshots: [
-          {
-            interfaceType: "desktop",
-            images: [FlightDashboard],
-          },
-        ],
+        id: "car-rental-seo",
+        name: "Car rental SEO",
+        tagline: "Where the team edits regional search pages.",
+        cover: {
+          background: "#ffdc00",
+          layers: [{ image: CarRentalSeo, slot: "windowBleedLeft" }],
+        },
+        screens: { desktop: [{ image: CarRentalSeo, caption: "Edit a regional page" }] },
       },
     ],
   },
   {
+    id: "lingotalk",
     jobTitle: "Frontend Engineer Intern",
-    company: {
-      name: "Lingotalk",
-      logo: LingotalkLogo,
-      about:
-        "Established in 2017, LingoTalk provides efficient language learning solutions, offering courses in 10 languages on web and mobile platforms. With recent investor support and participation in programs like Alibaba's accelerator, LingoTalk invites emerging talents to join its mission of transforming language education in Indonesia.",
-    },
-    location: "Jakarta, Indonesia",
+    company: { name: "Lingotalk", mark: LingotalkMark },
+    city: "Jakarta",
     startDate: "Apr 2021",
     endDate: "Aug 2021",
-    description: (
+    highlights: [
       <>
-        Built the IELTS/TOEFL test system and internal admin dashboard from the
-        ground up, ensuring seamless integration and functionality across all
-        components. Collaborated with product and design teams to deliver a
-        modern and intuitive website, leveraging{" "}
-        <span className="font-semibold">Svelte.js (Sapper)</span> to develop
-        efficient and scalable web applications.
-      </>
-    ),
-    id: "lingotalk",
+        Built the <strong>IELTS/TOEFL test system</strong> and its admin
+        dashboard from scratch with Svelte.
+      </>,
+    ],
   },
 ];
 

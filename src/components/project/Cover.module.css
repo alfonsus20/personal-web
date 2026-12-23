@@ -1,0 +1,161 @@
+/*
+ * Every device is sized in cqw, so a cover scales as one picture from a
+ * full-width hero down to a timeline thumbnail.
+ */
+.cover {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 5 / 4;
+  border-radius: 6px;
+  container-type: inline-size;
+}
+
+.thumb {
+  border-radius: 4px;
+}
+
+.phone,
+.window {
+  position: absolute;
+  display: block;
+  box-shadow: 0 2cqw 5cqw -1cqw rgb(10 20 35 / 0.36);
+}
+
+.phone {
+  width: var(--w);
+  padding: calc(var(--w) * 0.03);
+  background: #0d0e0f;
+  border-radius: calc(var(--w) * 0.155);
+}
+
+.phone img {
+  width: 100%;
+  aspect-ratio: 1 / 2.16;
+  object-fit: cover;
+  object-position: top;
+  border-radius: calc(var(--w) * 0.126);
+  background-color: #fff;
+}
+
+.phone .statusBar {
+  border-top: calc(var(--w) * 0.085) solid #fff;
+}
+
+.window {
+  overflow: hidden;
+  border-radius: 0.7cqw;
+  background: #fff;
+}
+
+.window img {
+  width: 100%;
+  height: auto;
+}
+
+/* Three phones, outer two tilted */
+.phoneTiltLeft {
+  --w: 34cqw;
+  left: -3cqw;
+  top: 25cqw;
+  rotate: -7deg;
+}
+.phoneTiltCenter {
+  --w: 34cqw;
+  left: 33cqw;
+  top: 18cqw;
+}
+.phoneTiltRight {
+  --w: 34cqw;
+  left: 69cqw;
+  top: 25cqw;
+  rotate: 7deg;
+}
+
+/* Two large phones, staggered */
+.phoneDuoFront {
+  --w: 38cqw;
+  left: 9cqw;
+  top: 9cqw;
+}
+.phoneDuoBack {
+  --w: 38cqw;
+  left: 53cqw;
+  top: 22cqw;
+}
+
+/* Three upright phones */
+.phoneRowLeft {
+  --w: 31cqw;
+  left: -1cqw;
+  top: 27cqw;
+}
+.phoneRowCenter {
+  --w: 35cqw;
+  left: 32.5cqw;
+  top: 12cqw;
+}
+.phoneRowRight {
+  --w: 31cqw;
+  left: 70cqw;
+  top: 27cqw;
+}
+
+/* A window with a phone in front */
+.windowBeside {
+  width: 92cqw;
+  left: 7cqw;
+  top: 7cqw;
+}
+.phoneBeside {
+  --w: 36cqw;
+  left: 56cqw;
+  top: 20cqw;
+}
+
+/* Single windows */
+.windowBleedRight {
+  width: 124cqw;
+  left: 9cqw;
+  top: 10cqw;
+}
+.windowBleedRightLarge {
+  width: 152cqw;
+  left: 9cqw;
+  top: 10cqw;
+}
+.windowBleedLeft {
+  width: 124cqw;
+  right: 9cqw;
+  top: 10cqw;
+}
+.windowWhole {
+  width: 84cqw;
+  left: 8cqw;
+  top: 16.4cqw;
+}
+
+/* Two overlapping windows */
+.windowStackBack {
+  width: 108cqw;
+  left: 27cqw;
+  top: 9cqw;
+}
+.windowStackFront {
+  width: 80cqw;
+  left: -7cqw;
+  top: 26cqw;
+}
+
+@media (min-width: 768px) {
+  .wide {
+    aspect-ratio: 2.1;
+  }
+  .wide .windowBeside {
+    width: 62cqw;
+  }
+  .wide .phoneBeside {
+    --w: 20cqw;
+    left: 71cqw;
+    top: 10cqw;
+  }
+}
