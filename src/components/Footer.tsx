@@ -8,7 +8,7 @@ const LINKS = [
 
 const Footer = () => {
   return (
-    <footer id="contact" className="gutter pb-12 pt-24 lg:pt-40">
+    <footer id="contact" className="px-gutter pb-12 pt-24 lg:pt-40">
       <a
         href={`mailto:${EMAIL}`}
         className="link inline-block py-1.5 text-[clamp(17px,5.6vw,36px)] font-semibold leading-tight tracking-tight md:text-[clamp(32px,4.1vw,56px)]"

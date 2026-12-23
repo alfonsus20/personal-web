@@ -15,7 +15,7 @@ export type Screen = {
   trimMargins?: boolean;
 };
 
-/** Where a device sits on a cover. Positions live in Cover.module.css. */
+/** Where a device sits on a cover. Positions live in Cover.tsx. */
 export type CoverSlot =
   | "phoneTiltLeft"
   | "phoneTiltCenter"
@@ -43,6 +43,7 @@ export type CoverLayer = {
 };
 
 export type ProjectCover = {
+  /** Tailwind background class. */
   background: string;
   /** Drawn in order, so the last layer is on top. */
   layers: CoverLayer[];

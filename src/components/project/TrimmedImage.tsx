@@ -1,6 +1,6 @@
 import Image, { ImageProps } from "next/image";
 
-type TrimmedImageProps = Omit<ImageProps, "className" | "style">;
+type TrimmedImageProps = Omit<ImageProps, "className">;
 
 /**
  * Shows the centre 71% of a full-width desktop capture, which cuts the empty
@@ -11,8 +11,7 @@ const TrimmedImage = ({ alt, ...props }: TrimmedImageProps) => (
     <Image
       {...props}
       alt={alt}
-      className="absolute top-0 max-w-none"
-      style={{ width: "140.85%", height: "auto", left: "-20.42%" }}
+      className="absolute left-[-20.42%] top-0 h-auto w-[140.85%] max-w-none"
     />
   </span>
 );

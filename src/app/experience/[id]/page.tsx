@@ -42,7 +42,7 @@ const ExperienceDetail = async ({ params }: ExperienceDetailProps) => {
 
   return (
     <>
-      <section className="gutter pb-[clamp(48px,6vw,88px)] pt-[clamp(32px,5vw,72px)]">
+      <section className="px-gutter pb-[clamp(48px,6vw,88px)] pt-[clamp(32px,5vw,72px)]">
         <h1 className="text-[clamp(30px,4.1vw,56px)] font-semibold leading-[1.1] tracking-[-0.025em]">
           {company.name}
         </h1>

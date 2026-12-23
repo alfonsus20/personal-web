@@ -111,7 +111,7 @@ const EXPERIENCE_DATA: ExperienceData[] = [
         description:
           "Fix a misspelled name on a ticket you already bought. The page checks whether the airline allows it, collects the documents and tracks the request.",
         cover: {
-          background: "#bfe0f7",
+          background: "bg-[#bfe0f7]",
           layers: [
             { image: NachosDesktop2, slot: "windowBeside", trimMargins: true },
             { image: Nachos2, slot: "phoneBeside", statusBar: true },
@@ -145,7 +145,7 @@ const EXPERIENCE_DATA: ExperienceData[] = [
         description:
           "Move a booked bus trip to another departure. The original seat stays yours until the change is complete.",
         cover: {
-          background: "#d5e8b8",
+          background: "bg-[#d5e8b8]",
           layers: [
             { image: Berau5, slot: "phoneTiltLeft", statusBar: true },
             { image: Berau6, slot: "phoneTiltRight", statusBar: true },
@@ -170,7 +170,7 @@ const EXPERIENCE_DATA: ExperienceData[] = [
         description:
           "Airlines don’t always notify Traveloka when a flight changes. Travellers can report the change with proof and get a confirmation by email.",
         cover: {
-          background: "#0b58b4",
+          background: "bg-[#0b58b4]",
           layers: [
             { image: Latios5, slot: "phoneDuoFront" },
             { image: Latios1, slot: "phoneDuoBack" },
@@ -200,7 +200,7 @@ const EXPERIENCE_DATA: ExperienceData[] = [
         description:
           "Add baggage, delay or travel cover to an existing flight booking in two steps: choose the cover, then pay.",
         cover: {
-          background: "#dcd8f0",
+          background: "bg-[#dcd8f0]",
           layers: [
             { image: SCO4, slot: "phoneRowLeft" },
             { image: SCO2, slot: "phoneRowCenter" },
@@ -243,7 +243,7 @@ const EXPERIENCE_DATA: ExperienceData[] = [
           </>
         ),
         cover: {
-          background: "#2c4459",
+          background: "bg-[#2c4459]",
           layers: [
             { image: TrainSEOStation1, slot: "windowStackBack", trimMargins: true },
             { image: TrainSEORoute1, slot: "windowStackFront", trimMargins: true },
@@ -279,7 +279,7 @@ const EXPERIENCE_DATA: ExperienceData[] = [
         name: "Live view",
         tagline: "Follow every vehicle on a map, with its deliveries alongside.",
         cover: {
-          background: "#143d8c",
+          background: "bg-[#143d8c]",
           layers: [{ image: Liveview, slot: "windowBleedRight" }],
         },
         screens: { desktop: [{ image: Liveview, caption: "Vehicle on the live map" }] },
@@ -289,7 +289,7 @@ const EXPERIENCE_DATA: ExperienceData[] = [
         name: "Fleet availability",
         tagline: "See which vehicles are free, hour by hour.",
         cover: {
-          background: "#d9e4f6",
+          background: "bg-[#d9e4f6]",
           layers: [{ image: FleetAvailability, slot: "windowBleedRight" }],
         },
         screens: { desktop: [{ image: FleetAvailability, caption: "Daily vehicle schedule" }] },
@@ -299,7 +299,7 @@ const EXPERIENCE_DATA: ExperienceData[] = [
         name: "Fleet tasks",
         tagline: "Find and filter every assignment.",
         cover: {
-          background: "#d9e4f6",
+          background: "bg-[#d9e4f6]",
           layers: [{ image: FleetTask2, slot: "windowBleedLeft" }],
         },
         screens: {
@@ -314,7 +314,7 @@ const EXPERIENCE_DATA: ExperienceData[] = [
         name: "Orders",
         tagline: "Take a delivery from draft to received.",
         cover: {
-          background: "#f4c9c6",
+          background: "bg-[#f4c9c6]",
           layers: [{ image: OrderManagement, slot: "windowBleedRight" }],
         },
         screens: {
@@ -329,7 +329,7 @@ const EXPERIENCE_DATA: ExperienceData[] = [
         name: "Dashboard",
         tagline: "Deliveries, vehicles and fuel at a glance.",
         cover: {
-          background: "#f4c9c6",
+          background: "bg-[#f4c9c6]",
           layers: [{ image: Dashboard, slot: "windowBleedLeft" }],
         },
         screens: { desktop: [{ image: Dashboard, caption: "Delivery overview" }] },
@@ -367,9 +367,9 @@ const EXPERIENCE_DATA: ExperienceData[] = [
       {
         id: "lucky-spin",
         name: "Lucky Spin",
-        tagline: "A prize wheel for an esports league event.",
+        tagline: "A prize wheel for the game Arena of Valor (AOV).",
         cover: {
-          background: "#4a1b8f",
+          background: "bg-[#4a1b8f]",
           layers: [{ image: LuckySpin, slot: "windowWhole" }],
         },
         screens: { desktop: [{ image: LuckySpin, caption: "Spin the wheel" }] },
@@ -379,7 +379,7 @@ const EXPERIENCE_DATA: ExperienceData[] = [
         name: "Gambit Chest",
         tagline: "Pick the rewards you want, then draw for them.",
         cover: {
-          background: "#a8391c",
+          background: "bg-[#a8391c]",
           layers: [{ image: GambitChest, slot: "windowWhole" }],
         },
         screens: { desktop: [{ image: GambitChest, caption: "Choose rewards and draw" }] },
@@ -406,7 +406,7 @@ const EXPERIENCE_DATA: ExperienceData[] = [
         name: "Car rental dashboard",
         tagline: "Where rental partners confirm and manage orders.",
         cover: {
-          background: "#ffdc00",
+          background: "bg-[#ffdc00]",
           layers: [{ image: CarRentalDashboard, slot: "windowBleedRight" }],
         },
         screens: { desktop: [{ image: CarRentalDashboard, caption: "Partner orders" }] },
@@ -416,7 +416,7 @@ const EXPERIENCE_DATA: ExperienceData[] = [
         name: "Flight dashboard",
         tagline: "Where the flight team tracks ticket issuance.",
         cover: {
-          background: "#0064d2",
+          background: "bg-[#0064d2]",
           layers: [{ image: FlightDashboard, slot: "windowBleedLeft" }],
         },
         screens: { desktop: [{ image: FlightDashboard, caption: "Issuance status" }] },
@@ -426,7 +426,7 @@ const EXPERIENCE_DATA: ExperienceData[] = [
         name: "Car pool management",
         tagline: "Where partners keep their pick-up points.",
         cover: {
-          background: "#0064d2",
+          background: "bg-[#0064d2]",
           layers: [{ image: Carpool4, slot: "windowBleedRightLarge" }],
         },
         screens: {
@@ -442,7 +442,7 @@ const EXPERIENCE_DATA: ExperienceData[] = [
         name: "Car rental SEO",
         tagline: "Where the team edits regional search pages.",
         cover: {
-          background: "#ffdc00",
+          background: "bg-[#ffdc00]",
           layers: [{ image: CarRentalSeo, slot: "windowBleedLeft" }],
         },
         screens: { desktop: [{ image: CarRentalSeo, caption: "Edit a regional page" }] },

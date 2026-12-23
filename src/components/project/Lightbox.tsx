@@ -15,8 +15,7 @@ const Lightbox = ({ screen, onClose }: LightboxProps) => {
 
   useEffect(() => {
     const dialog = dialogRef.current;
-    dialog?.showModal();
-    return () => dialog?.close();
+    if (dialog && !dialog.open) dialog.showModal();
   }, []);
 
   return (
@@ -34,7 +33,11 @@ const Lightbox = ({ screen, onClose }: LightboxProps) => {
       >
         {screen.trimMargins ? (
           <span className="block w-[min(96vw,calc(94vh*1.47))]">
-            <TrimmedImage src={screen.image} alt={screen.caption} sizes="136vw" />
+            <TrimmedImage
+              src={screen.image}
+              alt={screen.caption}
+              sizes="136vw"
+            />
           </span>
         ) : (
           <Image

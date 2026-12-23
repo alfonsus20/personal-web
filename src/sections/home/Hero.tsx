@@ -3,7 +3,7 @@ import MyPhoto from "@/assets/images/photo.webp";
 
 const Hero = () => {
   return (
-    <section className="gutter grid items-center gap-6 pb-12 pt-3.5 md:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] md:pb-[72px] md:pt-10 lg:min-h-[calc(min(100vh,800px)-96px)] lg:pb-10 lg:pt-0">
+    <section className="px-gutter grid items-center gap-6 pb-12 pt-3.5 md:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] md:pb-[72px] md:pt-10 lg:min-h-[calc(min(100vh,800px)-96px)] lg:pb-10 lg:pt-0">
       <div>
         <h1 className="max-w-[19em] text-pretty text-[clamp(32px,9.4vw,42px)] font-semibold leading-[1.1] tracking-[-0.025em] md:text-[clamp(32px,5.2vw,48px)]">
           I’m Alfonsus, a software engineer at Traveloka in Jakarta.

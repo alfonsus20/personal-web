@@ -9,6 +9,10 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      spacing: {
+        // Page gutter. Past 1328px it grows, so content stops at that width.
+        gutter: "max(clamp(18px, 4vw, 56px), (100vw - 1328px) / 2)",
+      },
       colors: {
         ink: "#121314",
         soft: "#62666a",

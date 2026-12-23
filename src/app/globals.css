@@ -2,20 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  /* Page gutter. Past 1328px it grows, so content stops at that width. */
-  --gutter: max(clamp(18px, 4vw, 56px), (100vw - 1328px) / 2);
-}
-
 @layer base {
   html {
-    @apply scroll-smooth motion-reduce:scroll-auto;
-    scroll-padding-top: 24px;
+    @apply scroll-pt-6 scroll-smooth motion-reduce:scroll-auto;
   }
 
   body {
-    @apply bg-white text-[17px] leading-normal text-ink antialiased;
-    overflow-x: clip;
+    @apply overflow-x-clip bg-white text-[17px] leading-normal text-ink antialiased;
   }
 
   strong {
@@ -23,8 +16,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid #0b6fd6;
-    outline-offset: 3px;
+    @apply outline outline-2 outline-offset-[3px] outline-[#0b6fd6];
   }
 }
 
@@ -35,11 +27,5 @@
 
   .link {
     @apply underline decoration-[#9ea3a7] decoration-1 underline-offset-[0.2em] hover:decoration-current;
-  }
-}
-
-@layer utilities {
-  .gutter {
-    padding-inline: var(--gutter);
   }
 }

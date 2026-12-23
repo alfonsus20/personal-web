@@ -38,7 +38,7 @@ const Header = () => {
   }, [open]);
 
   return (
-    <header className="gutter relative flex items-center justify-between gap-6 py-3.5 md:py-[22px]">
+    <header className="px-gutter relative flex items-center justify-between gap-6 py-3.5 md:py-[22px]">
       <Link
         href="/"
         className="relative z-30 py-2.5 font-semibold hover:underline"
@@ -74,7 +74,7 @@ const Header = () => {
         id="site-menu"
         aria-label="Main"
         className={cn(
-          "max-md:gutter max-md:fixed max-md:inset-0 max-md:z-20 max-md:flex-col max-md:gap-1.5 max-md:overflow-y-auto max-md:bg-white max-md:pt-[104px]",
+          "max-md:px-gutter max-md:fixed max-md:inset-0 max-md:z-20 max-md:flex-col max-md:gap-1.5 max-md:overflow-y-auto max-md:bg-white max-md:pt-[104px]",
           "md:flex md:items-center md:gap-8",
           open ? "flex" : "hidden",
         )}
