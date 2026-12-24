@@ -1,23 +1,28 @@
-import Navigation from "@/components/Navigation";
-import { Inter } from "next/font/google";
+import Header from "@/components/Header";
+import { Schibsted_Grotesk } from "next/font/google";
 import Script from "next/script";
 import Footer from "@/components/Footer";
-import ScrollToTop from "@/components/ScrollToTop";
-import ActiveSectionContextProvider from "@/context/ActiveSectionContext";
 import ScrollToHash from "@/components/ScrollToHash";
 import "./globals.css";
 import type { Metadata } from "next";
+import { PRODUCTION_URL } from "@/constants";
 
-const inter = Inter({
-  weight: ["300", "400", "500", "600", "700"],
+const schibstedGrotesk = Schibsted_Grotesk({
+  weight: ["400", "500", "600"],
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "Alfonsus Avianto Chandrawan",
-  description: "A frontend web engineer.",
+  metadataBase: new URL(PRODUCTION_URL),
+  title: {
+    default: "Alfonsus Avianto Chandrawan, Software Engineer",
+    template: "%s | Alfonsus Avianto Chandrawan",
+  },
+  description:
+    "Software engineer at Traveloka in Jakarta, building web and mobile products with React, Next.js and TypeScript.",
   keywords: [
     "Alfonsus Avianto Chandrawan",
+    "Software Engineer",
     "Frontend Engineer",
     "Web Developer",
     "React",
@@ -39,15 +44,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="scroll-pt-28">
-      <body suppressHydrationWarning={true} className={inter.className}>
+    <html lang="en" data-scroll-behavior="smooth">
+      <body suppressHydrationWarning={true} className={schibstedGrotesk.className}>
         <ScrollToHash />
-        <ActiveSectionContextProvider>
-          <Navigation />
-          <main>{children}</main>
-          <Footer />
-          <ScrollToTop />
-        </ActiveSectionContextProvider>
+        <Header />
+        <main>{children}</main>
+        <Footer />
         <Script id="clarity_tracker">
           {`(function(c,l,a,r,i,t,y){
                 c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};

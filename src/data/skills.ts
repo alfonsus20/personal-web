@@ -1,43 +1,31 @@
 const skillSet = [
   {
-    title: "Programming Language",
-    skills: ["Javascript", "Typescript", "Java", "PHP"],
+    title: "Main stack",
+    skills: [
+      "TypeScript",
+      "React",
+      "Next.js",
+      "React Native",
+      "Playwright",
+      "GitHub Actions",
+    ],
   },
   {
-    title: "Frontend",
+    title: "Also experienced with",
     skills: [
-      "HTML",
-      "CSS",
-      "SASS",
-      "React.js",
-      "Next.js",
-      "Vue.js",
+      "Vue",
+      "Svelte",
       "Redux",
-      "Tailwind",
-      "Chakra UI",
-      "PWA",
-      "Vite",
-      "Webpack",
-      "Storybook",
+      "Tailwind CSS",
+      "Sass",
       "Jest",
       "React Testing Library",
-      "Enzyme",
+      "Puppeteer",
     ],
   },
   {
     title: "Backend",
-    skills: [
-      "Node.js",
-      "Express.js",
-      "Nest.js",
-      "SQL",
-      "Google Cloud Platform",
-      "Laravel"
-    ],
-  },
-  {
-    title: "Tools",
-    skills: ["Visual Studio Code", "Postman", "Figma", "Docker"],
+    skills: ["Node.js", "Express", "NestJS", "Laravel", "SQL", "Google Cloud"],
   },
 ];
 

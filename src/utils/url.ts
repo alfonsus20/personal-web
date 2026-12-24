@@ -1,1 +1,2 @@
-export const openNewTab = (url: string) => window.open(url, "_blank");
+export const getProjectHref = (experienceId: string, projectId: string) =>
+  `/experience/${experienceId}#${projectId}`;

@@ -2,16 +2,30 @@
 @tailwind components;
 @tailwind utilities;
 
-html {
-  @apply text-sm sm:text-base scroll-smooth;
-}
-
-body {
-  background-color: white;
-}
-
 @layer base {
-  ul {
-    @apply list-disc pl-4 space-y-1.5;
+  html {
+    @apply scroll-pt-6 scroll-smooth motion-reduce:scroll-auto;
+  }
+
+  body {
+    @apply overflow-x-clip bg-white text-[17px] leading-normal text-ink antialiased;
+  }
+
+  strong {
+    @apply font-semibold text-ink;
+  }
+
+  :focus-visible {
+    @apply outline outline-2 outline-offset-[3px] outline-[#0b6fd6];
+  }
+}
+
+@layer components {
+  .section-title {
+    @apply mb-7 text-[clamp(26px,2.7vw,36px)] font-semibold leading-tight tracking-[-0.02em];
+  }
+
+  .link {
+    @apply underline decoration-[#9ea3a7] decoration-1 underline-offset-[0.2em] hover:decoration-current;
   }
 }
