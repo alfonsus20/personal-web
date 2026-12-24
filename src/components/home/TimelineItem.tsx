@@ -61,7 +61,7 @@ const TimelineItem = ({
       </ul>
 
       {projects.length > 0 && (
-        <ul className="mt-6 grid grid-cols-2 gap-x-3.5 gap-y-4 md:grid-cols-3 lg:grid-cols-5">
+        <ul className="mt-6 grid grid-cols-2 gap-x-3.5 gap-y-4 md:grid-cols-3 lg:grid-cols-6">
           {projects.map((project) => (
             <li key={project.id}>
               <Link

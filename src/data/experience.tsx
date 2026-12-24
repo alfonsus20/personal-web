@@ -38,6 +38,15 @@ import Nachos4 from "@/assets/images/experience/traveloka/projects/nachos/nachos
 import Nachos5 from "@/assets/images/experience/traveloka/projects/nachos/nachos-mobile-5.png";
 import Nachos6 from "@/assets/images/experience/traveloka/projects/nachos/nachos-mobile-6.png";
 import Nachos7 from "@/assets/images/experience/traveloka/projects/nachos/nachos-mobile-7.png";
+import Credits1 from "@/assets/images/experience/traveloka/projects/travel-credits/credits-1.png";
+import Credits2 from "@/assets/images/experience/traveloka/projects/travel-credits/credits-2.png";
+import Credits3 from "@/assets/images/experience/traveloka/projects/travel-credits/credits-3.png";
+import Credits4 from "@/assets/images/experience/traveloka/projects/travel-credits/credits-4.png";
+import Credits5 from "@/assets/images/experience/traveloka/projects/travel-credits/credits-5.png";
+import Credits6 from "@/assets/images/experience/traveloka/projects/travel-credits/credits-6.png";
+import Credits3Cover from "@/assets/images/experience/traveloka/projects/travel-credits/credits-3-cover.png";
+import Credits4Cover from "@/assets/images/experience/traveloka/projects/travel-credits/credits-4-cover.png";
+import Credits5Cover from "@/assets/images/experience/traveloka/projects/travel-credits/credits-5-cover.png";
 
 // McEasy
 import McEasyMark from "@/assets/images/experience/mceasy/mark.webp";
@@ -213,6 +222,31 @@ const EXPERIENCE_DATA: ExperienceData[] = [
             { image: SCO3, caption: "See the total" },
             { image: SCO4, caption: "Read the terms" },
             { image: SCO5, caption: "What is and isn’t covered" },
+          ],
+        },
+      },
+      {
+        id: "travel-credits",
+        name: "Travel credit redemption",
+        tagline: "Book a new flight with credit from a refund.",
+        description:
+          "Book a new flight with the travel credit an airline gave for a refunded one. Travellers enter their credit code, then search and choose from that airline’s flights.",
+        cover: {
+          background: "bg-[#f9dd8f]",
+          layers: [
+            { image: Credits4Cover, slot: "phoneTiltLeft", statusBar: true },
+            { image: Credits3Cover, slot: "phoneTiltRight", statusBar: true },
+            { image: Credits5Cover, slot: "phoneTiltCenter", statusBar: true },
+          ],
+        },
+        screens: {
+          mobile: [
+            { image: Credits1, caption: "Find the credit code" },
+            { image: Credits2, caption: "Choose the airline" },
+            { image: Credits3, caption: "Enter the code" },
+            { image: Credits4, caption: "Search for a flight" },
+            { image: Credits5, caption: "Pick the departure" },
+            { image: Credits6, caption: "Pick the return" },
           ],
         },
       },
